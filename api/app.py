@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 
-from engine.detection_engine import analyze_text
+from engine.hybrid_engine import analyze_message
 from engine.job_posting_verifier import verify_posting
 
 app = Flask(__name__)
@@ -42,26 +42,39 @@ def health():
 @app.route("/check-message", methods=["POST"])
 def check_message():
     """
-    Expects JSON: { "text": "...", "channel": "whatsapp|telegram|email|other" }
-    Returns the rule-engine verdict. `ml_verdict` is a placeholder for the
-    not-yet-built ML classifier layer (Member 2, Weeks 10-16) — kept in the
-    response now so downstream code (extension/bots) doesn't need to change
-    shape later, only start receiving a real value instead of null.
+    Expects JSON:
+    {
+        "text": "...",
+        "channel": "whatsapp|telegram|email|other"
+    }
+
+    Returns the hybrid detection result.
     """
+
     data = request.get_json(silent=True) or {}
+
     text = data.get("text", "")
     channel = data.get("channel", "unknown")
 
-    if not text.strip():
-        return jsonify({"error": "text field is required and cannot be empty"}), 400
+    if not isinstance(text, str) or not text.strip():
+        return jsonify({
+            "error": "text field is required and cannot be empty"
+        }), 400
 
-    result = analyze_text(text)
+    result = analyze_message(text)
 
     return jsonify({
         "channel": channel,
-        "rule_engine": result.to_dict(),
-        "ml_verdict": None,  # TODO: wire up once Member 2's classifier is ready
-        "combined_verdict": result.verdict,  # currently == rule_engine verdict only
+        "rule_engine": {
+            "verdict": result["rule_verdict"],
+            "risk_score": result["risk_score"],
+            "matched_flags": result["matched_flags"]
+        },
+        "ml_verdict": result["ml_verdict"],
+        "ml_status": result["ml_status"],
+        "ml_probabilities": result.get("ml_probabilities"),
+        "combined_verdict": result["final_verdict"],
+        "decision_reason": result["decision_reason"]
     })
 
 
