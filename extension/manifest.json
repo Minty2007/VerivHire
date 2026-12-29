@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "VerivHire — Internship & Job Scam Checker",
+  "version": "0.1.0",
+  "description": "Right-click any selected text (WhatsApp Web, Gmail, a webpage) to check it for internship/job scam indicators. Prototype build — TRL 3.",
+  "permissions": ["contextMenus", "storage", "activeTab", "scripting"],
+  "host_permissions": ["http://localhost:5000/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "VerivHire"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
