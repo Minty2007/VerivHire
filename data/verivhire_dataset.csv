@@ -1,0 +1,17 @@
+
+message_id,text,label,channel,source_type,source_reference
+VH001,"Congratulations! You have been selected for a Data Entry Internship. Pay a registration fee of Rs 499 to confirm your seat. Contact us on WhatsApp only.",LIKELY_SCAM,whatsapp,other,legacy_dataset_row_1
+VH002,"We are pleased to offer you a Software Engineering Internship at Acme Corp. Please find attached the offer letter and reporting instructions. Contact hr@acmecorp.com for any queries.",SAFE,email,other,legacy_dataset_row_2
+VH003,"Work from home and earn Rs 15000 per day, no experience needed! Join our telegram group t.me/fastcash_jobs to start immediately.",SUSPICIOUS,telegram,other,legacy_dataset_row_3
+VH004,"Your application for the Data Analyst Internship at Infosys has been shortlisted. The interview is scheduled via the official careers portal. Please log in with your registered credentials.",SAFE,email,other,legacy_dataset_row_4
+VH005,"URGENT: Limited seats left for Content Writing Internship. Pay a security deposit of Rs 999 within 2 hours to lock your slot. HR contact: hr.jobs2024@gmail.com",LIKELY_SCAM,whatsapp,other,legacy_dataset_row_5
+VH006,"Thank you for applying to the Marketing Internship at Unilever. Our HR team will reach out via your registered email within 5 working days.",SAFE,email,other,legacy_dataset_row_6
+VH007,"Hi, we saw your resume online. Congratulations, you are selected for Data Entry work from home job. No interview needed. Send Rs 350 as verification amount to activate your ID.",LIKELY_SCAM,whatsapp,other,legacy_dataset_row_7
+VH008,"Reminder: your final-round interview for the Backend Developer Internship is tomorrow at 10 AM via Google Meet. Link attached.",SAFE,email,other,legacy_dataset_row_8
+VH009,"Earn unlimited income from home! Be your own boss. No specific skills required. Fill this google form with your bank account and Aadhar details to get started.",LIKELY_SCAM,telegram,other,legacy_dataset_row_9
+VH010,"Internship offer letter attached for the position of UI/UX Design Intern at Zoho Corporation. Please complete your joining formalities on the official HR portal.",SAFE,email,other,legacy_dataset_row_10
+VH011,"Flexible hours, high income guaranteed! Earn Rs 25000 per week doing simple data entry tasks. Message us on WhatsApp to join now, limited slots!",SUSPICIOUS,whatsapp,other,legacy_dataset_row_11
+VH012,"Your internship stipend for this month has been processed. Please check your registered bank account within 3-5 working days as per company policy.",SAFE,email,other,legacy_dataset_row_12
+VH013,"Act now! Only 3 seats left for Telegram-based data entry internship. Registration fee Rs 599, refundable after 1 month of work.",LIKELY_SCAM,telegram,other,legacy_dataset_row_13
+VH014,"You have been shortlisted for the second round of interviews for the Software Intern role. Please confirm your availability by replying to this email.",SAFE,email,other,legacy_dataset_row_14
+VH015,"Hello, this is regarding your job application. Kindly pay Rs 1500 as a one-time verification charge to receive your offer letter and start working immediately.",LIKELY_SCAM,whatsapp,other,legacy_dataset_row_15
