@@ -1,10 +1,39 @@
+
+# Python virtual environments
 .venv/
+venv/
+env/
+
+# Python cache
 __pycache__/
 *.py[cod]
+*$py.class
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# Testing and development
 .pytest_cache/
+.coverage
+htmlcov/
+
+# IDE files
 .idea/
 .vscode/
 .DS_Store
+
+# Raw datasets - do not upload
+data/raw/
+
+# Generated and processed datasets
+data/processed/
+
+# Intermediate model-training predictions
+reports/emscad_oof_predictions.csv
+
+# Python distribution files
+build/
+dist/
+*.egg-info/
