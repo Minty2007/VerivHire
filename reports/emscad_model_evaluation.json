@@ -1,0 +1,34 @@
+{
+    "selected_model": "Logistic Regression",
+    "selection_metric": "mean_cv_pr_auc",
+    "cross_validation": {
+        "Multinomial Naive Bayes": {
+            "precision": 0.7080132589708513,
+            "recall": 0.17894901470128247,
+            "f1": 0.28335307532452025,
+            "pr_auc": 0.42319025730232235,
+            "roc_auc": 0.9026884570457628
+        },
+        "Logistic Regression": {
+            "precision": 0.8164817115319829,
+            "recall": 0.8124283182149933,
+            "f1": 0.8139777022320283,
+            "pr_auc": 0.8811077040207129,
+            "roc_auc": 0.9856998149210769
+        }
+    },
+    "test_pr_auc": 0.8473401245009803,
+    "test_roc_auc": 0.9791836173114847,
+    "confusion_matrix": [
+        [
+            3363,
+            40
+        ],
+        [
+            42,
+            131
+        ]
+    ],
+    "training_records": 14304,
+    "testing_records": 3576
+}
